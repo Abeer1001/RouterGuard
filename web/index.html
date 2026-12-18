@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <title>RouterGuard — Network Intelligence Platform</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">R</span><span><b>RouterGuard</b><small>NETWORK INTELLIGENCE</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="nav">
+      <a href="#overview" data-page="overview"><i>◫</i> Overview</a>
+      <a href="#assistant" data-page="assistant"><i>✳</i> AI Assistant</a>
+      <a href="#monitoring" data-page="monitoring"><i>⌁</i> Live Monitoring</a>
+      <a href="#incidents" data-page="incidents"><i>⚠</i> Incidents <span id="incidentBadge" class="badge"></span></a>
+      <a href="#targets" data-page="targets"><i>⌖</i> Network Targets</a>
+      <a href="#reliability" data-page="reliability"><i>◷</i> Reliability &amp; SLA</a>
+      <a href="#reports" data-page="reports"><i>▤</i> Reports</a>
+      <a href="#settings" data-page="settings"><i>⚙</i> Settings</a>
+    </nav>
+    <div class="side-bottom">
+      <div class="api-state"><span id="apiDot" class="dot"></span><span><b id="apiText">Connecting…</b><small>Local API connection</small></span></div>
+      <small class="privacy">Local monitoring · SQLite · no cloud</small>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">NETWORK OPERATIONS</div><h1 id="pageTitle">Overview</h1></div><div class="top-actions"><span class="timezone" id="timezone">Local timezone</span><button class="button secondary" id="refresh">↻ <span>Refresh</span></button><span class="user-avatar">RG</span></div></header>
+    <section id="page" aria-live="polite"><div class="loading">Loading live monitoring data…</div></section>
+    <footer>RouterGuard — Real-Time Router Telemetry, Anomaly Detection &amp; Root Cause Analysis <span id="footerTime"></span></footer>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="modalBody"></div></dialog>
+  <script src="/app.js" defer></script>
+</body>
+</html>

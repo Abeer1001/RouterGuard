@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+data/
+reports/
+.venv/
+dist/
+esp8266/firmware/RouterGuardNode/config.h
