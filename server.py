@@ -537,10 +537,10 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     initialize()
-    port=int(os.environ.get("ROUTERGUARD_PORT","8000"))
-    server=ThreadingHTTPServer(("127.0.0.1",port),Handler)
+    port = int(os.environ.get("PORT", os.environ.get("ROUTERGUARD_PORT", "8000")))
+    server = ThreadingHTTPServer(("0.0.0.0", port), Handler)
     server.daemon_threads=True
-    print(f"RouterGuard — Network Intelligence Platform listening at http://127.0.0.1:{port}")
+    print(f"RouterGuard — Network Intelligence Platform listening on port {port}")
     print(f"SQLite database: {DB_PATH}")
     try: server.serve_forever()
     except KeyboardInterrupt: print("Stopping RouterGuard…")
